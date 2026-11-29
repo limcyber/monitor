@@ -1,14 +1,7 @@
 {
-  "updated_at_et": "2026-11-29 12:02 ET",
+  "updated_at_et": "2026-11-29 18:15 ET",
   "count": 200,
   "items": [
-    {
-      "generated_at_et": "2026-10-14 20:12 ET",
-      "market_data_as_of": "2026-10-14 15:30 ET (5분봉)",
-      "status": "error",
-      "error": "종목 AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'",
-      "items": []
-    },
     {
       "generated_at_et": "2026-10-15 00:56 ET",
       "market_data_as_of": "2026-10-14 15:30 ET (5분봉)",
@@ -24188,6 +24181,160 @@
       "status": "error",
       "error": "종목 AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'",
       "items": []
+    },
+    {
+      "generated_at_et": "2026-11-29 18:15 ET",
+      "market_data_as_of": "2026-11-27 14:35 ET (5분봉)",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "ticker": "NVDA",
+          "ai_score": 15,
+          "ai_state": "회피",
+          "ai_action": "관망",
+          "ai_note": "CEO 복귀에도 불구하고 중국 수출 규제 및 의회 조사 등 악재가 지속되고 있어 단기적 불확실성이 높습니다. 보유 중이라면, 의회 청문회 결과와 규제 동향을 면밀히 지켜보며 대응하는 것이 좋겠습니다.",
+          "close": 149.77,
+          "change_pct": 0.3148003607737815,
+          "score": 12,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "TSLA",
+          "ai_score": 55,
+          "ai_state": "약한 매수",
+          "ai_action": "분할 매수",
+          "ai_note": "로보택시 사업 기대감과 FSD 업데이트 소식이 긍정적이나, 높은 밸류에이션과 주주총회 이슈는 부담입니다. 분할 매수를 고려하되, 로보택시 관련 구체적인 성과 발표를 기다리는 것이 좋겠습니다.",
+          "close": 399.0,
+          "change_pct": 4.961325991688792,
+          "score": 45,
+          "state": "약함",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "META",
+          "ai_score": 40,
+          "ai_state": "중립",
+          "ai_action": "관망",
+          "ai_note": "AI 모델 오픈소스 공개 및 과학 연구 협력 등 긍정적인 뉴스가 있으나, 데이터센터 공급망 이슈와 개인정보 보호 관련 규제는 여전히 부담입니다. 당분간은 관망하며 추가적인 사업 성과를 지켜보는 것이 좋겠습니다.",
+          "close": 628.1503,
+          "change_pct": 2.994029236908946,
+          "score": 37,
+          "state": "약함",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "AMD",
+          "ai_score": 10,
+          "ai_state": "회피",
+          "ai_action": "관망",
+          "ai_note": "데이터센터 사업 성장과 AI 가속기 시장 확대는 긍정적이나, 중국 수출 규제 및 조사 관련 루머는 리스크 요인입니다. 현재로서는 관망하며 경쟁사 동향과 규제 리스크를 주시하는 것이 좋겠습니다.",
+          "close": 422.16,
+          "change_pct": 3.9726131737056303,
+          "score": 8,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "TEM",
+          "ai_score": 5,
+          "ai_state": "매도",
+          "ai_action": "비중 축소",
+          "ai_note": "AstraZeneca와의 협력 연장은 긍정적이나, CEO의 주식 매도와 전반적인 시장 약세는 부담입니다. 보유 중이라면, 추가적인 하락 가능성을 염두에 두고 비중 축소를 고려하는 것이 좋겠습니다.",
+          "close": 55.79,
+          "change_pct": 1.918155442706615,
+          "score": 8,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "TEM 최근 중기 데드크로스: 20일선이 50일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 28 (과매도 구간)"
+          ],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "bear"
+          }
+        },
+        {
+          "ticker": "SOXX",
+          "ai_score": 12,
+          "ai_state": "회피",
+          "ai_action": "관망",
+          "ai_note": "반도체 섹터 전반의 약세와 불확실성이 지속되고 있어 투자 심리가 위축된 상태입니다. 당분간은 시장 전반의 흐름을 지켜보며 반등 시점을 기다리는 것이 좋겠습니다.",
+          "close": 133.3998,
+          "change_pct": 4.234877715974661,
+          "score": 10,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "SERV",
+          "ai_score": 8,
+          "ai_state": "매도",
+          "ai_action": "비중 축소",
+          "ai_note": "로봇 배송 네트워크 확장 및 비용 절감 노력에도 불구하고, 매출 전망 하향 조정과 주가 하락세는 우려스럽습니다. 보유 중이라면, 추가적인 하락 가능성을 염두에 두고 비중 축소를 고려하는 것이 좋겠습니다.",
+          "close": 2.46,
+          "change_pct": 7.423582575495402,
+          "score": 14,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "KORU",
+          "ai_score": 5,
+          "ai_state": "매도",
+          "ai_action": "비중 축소",
+          "ai_note": "한국 반도체 섹터의 부진과 레버리지 ETF의 특성상 변동성이 매우 큽니다. 현재 시장 상황에서는 적극적인 투자를 자제하고, 추세를 면밀히 관찰하며 신중하게 접근하는 것이 좋겠습니다.",
+          "close": 6.0197,
+          "change_pct": 14.225806865025504,
+          "score": 8,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        }
+      ]
     }
   ]
 }
