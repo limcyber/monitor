@@ -1,14 +1,7 @@
 {
-  "updated_at_et": "2026-12-02 21:49 ET",
+  "updated_at_et": "2026-12-03 22:46 ET",
   "count": 200,
   "items": [
-    {
-      "generated_at_et": "2026-10-15 19:59 ET",
-      "market_data_as_of": "2026-10-15 15:00 ET (5분봉)",
-      "status": "error",
-      "error": "종목 AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'",
-      "items": []
-    },
     {
       "generated_at_et": "2026-10-15 23:46 ET",
       "market_data_as_of": "2026-10-15 15:00 ET (5분봉)",
@@ -24288,6 +24281,162 @@
           "ai_state": "회피",
           "ai_action": "매도",
           "ai_note": "최근 급등 후 20일선과 50일선 아래로 하락하며 RSI가 47.9로 중립권에 있습니다. 보유 시 단기 반등 시 매도 고려.",
+          "close": 7.270100116729736,
+          "change_pct": 20.96671946520612,
+          "score": 14,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0010451229312620674,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        }
+      ]
+    },
+    {
+      "generated_at_et": "2026-12-03 22:46 ET",
+      "market_data_as_of": "2026-11-30 14:42 ET (5분봉)",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "ticker": "NVDA",
+          "ai_score": 10,
+          "ai_state": "회피",
+          "ai_action": "매도",
+          "ai_note": "최근 급등 후 단기 과열 우려. 20일선 및 50일선 하향 돌파 시 추가 하락 가능성 있음. 보유 시 140달러 지지선 이탈 시 손절 고려.",
+          "close": 151.19000244140625,
+          "change_pct": 0.4651451410000673,
+          "score": 12,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0011544428101935204,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "TSLA",
+          "ai_score": 60,
+          "ai_state": "관망",
+          "ai_action": "보유",
+          "ai_note": "단기 골든크로스 발생했으나 거래량 동반되지 않아 추세 전환 불확실. 400달러 지지선 유지 시 홀딩, 이탈 시 비중 축소 고려.",
+          "close": 412.6099853515625,
+          "change_pct": 3.152496337890631,
+          "score": 45,
+          "state": "약함",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "TSLA 최근 단기 골든크로스: 5일선이 20일선을 위로 돌파했습니다. 거래량 0.0x (거래량 약함) / RSI 61 (상방 우세)"
+          ],
+          "volume_ratio_20d": 0.016569394506774606,
+          "signals": {
+            "short_cross": "bull",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "META",
+          "ai_score": 30,
+          "ai_state": "약세",
+          "ai_action": "매도",
+          "ai_note": "50일선 하향 돌파 및 약한 거래량으로 상승 모멘텀 부족. 600달러 지지선 붕괴 시 추가 하락 가능성. 보유 시 620달러 저항선 돌파 여부 확인 후 대응.",
+          "close": 632.2849731445312,
+          "change_pct": 0.5286426888384321,
+          "score": 36,
+          "state": "약함",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0015107874812816957,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "AMD",
+          "ai_score": 15,
+          "ai_state": "회피",
+          "ai_action": "매도",
+          "ai_note": "시장 대비 약한 흐름 지속, 20일선 및 50일선 하향 돌파. 420달러 지지선 이탈 시 400달러까지 하락 가능성. 보유 시 440달러 저항선 돌파 여부 확인.",
+          "close": 431.760009765625,
+          "change_pct": 1.7006645016683253,
+          "score": 10,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0018036289589023577,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "TEM",
+          "ai_score": 5,
+          "ai_state": "매우 약세",
+          "ai_action": "매도",
+          "ai_note": "중기 데드크로스 발생 및 RSI 과매도 구간 진입. 55달러 지지선 붕괴 시 급락 위험. 보유 시 60달러 돌파 전까지 관망하며 손절가 50달러 설정.",
+          "close": 58.09989929199219,
+          "change_pct": 3.916829637912156,
+          "score": 6,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "TEM 최근 중기 데드크로스: 20일선이 50일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 17 (과매도 구간)"
+          ],
+          "volume_ratio_20d": 0.001904284814593193,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "bear"
+          }
+        },
+        {
+          "ticker": "SOXX",
+          "ai_score": 10,
+          "ai_state": "회피",
+          "ai_action": "매도",
+          "ai_note": "시장 대비 약세, 20일선 및 50일선 하향 돌파. 135달러 지지선 이탈 시 추가 하락 가능성. 보유 시 140달러 저항선 돌파 여부 확인.",
+          "close": 138.8000030517578,
+          "change_pct": 3.528004377668603,
+          "score": 14,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0012977164120069641,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "SERV",
+          "ai_score": 20,
+          "ai_state": "약세",
+          "ai_action": "매도",
+          "ai_note": "최근 급등 후 단기 과열 우려. 20일선 및 50일선 하향 돌파 시 조정 가능성. 보유 시 2.5달러 지지선 이탈 시 손절 고려.",
+          "close": 2.565000057220459,
+          "change_pct": 4.693877848919503,
+          "score": 19,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0017892524290893537,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "KORU",
+          "ai_score": 15,
+          "ai_state": "회피",
+          "ai_action": "매도",
+          "ai_note": "최근 급등 후 단기 과열 우려. 20일선 및 50일선 하향 돌파 시 조정 가능성. 보유 시 7달러 지지선 이탈 시 손절 고려.",
           "close": 7.270100116729736,
           "change_pct": 20.96671946520612,
           "score": 14,
