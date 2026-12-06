@@ -1,14 +1,7 @@
 {
-  "updated_at_et": "2026-12-05 15:45 ET",
+  "updated_at_et": "2026-12-05 20:59 ET",
   "count": 200,
   "items": [
-    {
-      "generated_at_et": "2026-10-16 18:55 ET",
-      "market_data_as_of": "2026-10-16 13:55 ET (5분봉)",
-      "status": "error",
-      "error": "종목 AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'",
-      "items": []
-    },
     {
       "generated_at_et": "2026-10-16 20:55 ET",
       "market_data_as_of": "2026-10-16 13:55 ET (5분봉)",
@@ -24745,6 +24738,166 @@
       "status": "error",
       "error": "종목 AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'",
       "items": []
+    },
+    {
+      "generated_at_et": "2026-12-05 20:59 ET",
+      "market_data_as_of": "2026-12-04 10:30 ET (5분봉)",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "ticker": "NVDA",
+          "ai_score": 15,
+          "ai_state": "회피",
+          "ai_action": "관망",
+          "ai_note": "20일선 및 50일선 아래에 위치하며 약세를 보입니다. 현재 시장 상황에서 신규 진입은 신중해야 합니다.",
+          "close": 137.32000732421875,
+          "change_pct": -8.799893309076555,
+          "score": 14,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.00545191635927402,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "TSLA",
+          "ai_score": 80,
+          "ai_state": "강세",
+          "ai_action": "소량 매수 / 대기",
+          "ai_note": "최근 단기 골든크로스 발생 및 50일선 위에 있어 긍정적입니다. 다만 거래량이 약해 추가 상승 여부는 지켜봐야 합니다.",
+          "close": 410.6400146484375,
+          "change_pct": -3.3242289275251413,
+          "score": 81,
+          "state": "강함",
+          "action": "아주 소규모 / 대기",
+          "cross_highlights": [
+            "TSLA 최근 단기 골든크로스: 5일선이 20일선을 위로 돌파했습니다. 거래량 0.0x (거래량 약함) / RSI 57 (상방 우세)"
+          ],
+          "volume_ratio_20d": 0.007947682834500126,
+          "signals": {
+            "short_cross": "bull",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "META",
+          "ai_score": 40,
+          "ai_state": "약보합",
+          "ai_action": "관망",
+          "ai_note": "단기 골든크로스가 나왔으나 거래량이 약하고 50일선 아래에 있어 추가 상승이 제한적일 수 있습니다.",
+          "close": 629.3800048828125,
+          "change_pct": 0.29800243630948575,
+          "score": 41,
+          "state": "약함",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "META 최근 단기 골든크로스: 5일선이 20일선을 위로 돌파했습니다. 거래량 0.0x (거래량 약함) / RSI 47 (중립)"
+          ],
+          "volume_ratio_20d": 0.003678901650956138,
+          "signals": {
+            "short_cross": "bull",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "AMD",
+          "ai_score": 25,
+          "ai_state": "약세",
+          "ai_action": "관망",
+          "ai_note": "시장 대비 약한 흐름을 보이며 20일선 및 50일선 아래에 있습니다. 현재로서는 매수 추천이 어렵습니다.",
+          "close": 445.7416076660156,
+          "change_pct": -9.11208239242185,
+          "score": 26,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.003612300902274826,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "TEM",
+          "ai_score": 15,
+          "ai_state": "약세",
+          "ai_action": "관망",
+          "ai_note": "20일선 및 50일선 아래에 위치하며 약세를 보입니다. 신규 진입은 고려하지 않는 것이 좋습니다.",
+          "close": 61.599998474121094,
+          "change_pct": -3.915149137941498,
+          "score": 17,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0017635632770051685,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "SOXX",
+          "ai_score": 30,
+          "ai_state": "약세",
+          "ai_action": "관망",
+          "ai_note": "단기 골든크로스가 나왔으나 20일선 및 50일선 아래에 있어 추세 전환을 확신하기 어렵습니다.",
+          "close": 136.9199981689453,
+          "change_pct": -7.046846346069124,
+          "score": 30,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "SOXX 최근 단기 골든크로스: 5일선이 20일선을 위로 돌파했습니다. 거래량 0.0x (거래량 약함) / RSI 43 (하방 우세)"
+          ],
+          "volume_ratio_20d": 0.004004618326624498,
+          "signals": {
+            "short_cross": "bull",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "SERV",
+          "ai_score": 15,
+          "ai_state": "약세",
+          "ai_action": "관망",
+          "ai_note": "20일선 및 50일선 아래에 위치하며 약세를 보입니다. 현재로서는 매수 추천이 어렵습니다.",
+          "close": 2.3987998962402344,
+          "change_pct": -3.274198476159196,
+          "score": 18,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0005257133659703945,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "KORU",
+          "ai_score": 25,
+          "ai_state": "약보합",
+          "ai_action": "관망",
+          "ai_note": "단기 골든크로스가 나왔으나 거래량이 약하고 50일선 아래에 있습니다. 최근 급등 후 숨 고르기 구간으로 보입니다.",
+          "close": 7.432700157165527,
+          "change_pct": -15.919682931344514,
+          "score": 26,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "KORU 최근 단기 골든크로스: 5일선이 20일선을 위로 돌파했습니다. 거래량 0.0x (거래량 약함) / RSI 49 (중립)"
+          ],
+          "volume_ratio_20d": 0.0017480882042903813,
+          "signals": {
+            "short_cross": "bull",
+            "mid_cross": "none"
+          }
+        }
+      ]
     }
   ]
 }
