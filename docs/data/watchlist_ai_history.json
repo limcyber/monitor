@@ -1,171 +1,7 @@
 {
-  "updated_at_et": "2026-12-12 19:47 ET",
+  "updated_at_et": "2026-12-13 09:01 ET",
   "count": 200,
   "items": [
-    {
-      "generated_at_et": "2026-10-18 18:06 ET",
-      "market_data_as_of": "2026-10-16 13:55 ET (5분봉)",
-      "status": "ok",
-      "error": null,
-      "items": [
-        {
-          "ticker": "NVDA",
-          "ai_score": 35,
-          "ai_state": "관망",
-          "ai_action": "보유 / 비중 축소",
-          "ai_note": "최근 단기 데드크로스 발생 및 RSI 하방 우세 신호 확인. AI 버블 우려와 함께 밸류에이션 부담이 작용하며 50일선 아래로 하락했습니다. 단기 반등 시 비중 축소를 고려할 수 있습니다.",
-          "close": 215.33999633789062,
-          "change_pct": -0.8700453099575456,
-          "score": 30,
-          "state": "회피",
-          "action": "회피 / 비중 축소",
-          "cross_highlights": [
-            "NVDA 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 34 (하방 우세)"
-          ],
-          "volume_ratio_20d": 0.0031127239979098506,
-          "signals": {
-            "short_cross": "bear",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "TSLA",
-          "ai_score": 40,
-          "ai_state": "관망",
-          "ai_action": "보유 / 비중 축소",
-          "ai_note": "로보택시 사업 불확실성 및 경쟁 심화 우려가 주가에 부담으로 작용하고 있습니다. 최근 단기 데드크로스 발생 및 RSI 중립 구간 확인. 20일선 아래에서 횡보하는 흐름이 지속될 경우 비중 축소를 고려해야 합니다.",
-          "close": 353.45001220703125,
-          "change_pct": -2.480407839592258,
-          "score": 31,
-          "state": "회피",
-          "action": "회피 / 비중 축소",
-          "cross_highlights": [
-            "TSLA 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 47 (중립)"
-          ],
-          "volume_ratio_20d": 0.002519959930899635,
-          "signals": {
-            "short_cross": "bear",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "META",
-          "ai_score": 50,
-          "ai_state": "보유",
-          "ai_action": "보유",
-          "ai_note": "AI 챗봇 'Muse' 출시와 함께 AI 경쟁력 강화 움직임이 보입니다. 다만, 소셜 미디어 중독 관련 소송 합의 및 주가 부진이 부담 요인입니다. 50일선 위에서 횡보하는 흐름을 보이며, 추가 상승 모멘텀이 약할 경우 비중 축소를 고려할 수 있습니다.",
-          "close": 707.155029296875,
-          "change_pct": -4.013050084421255,
-          "score": 55,
-          "state": "애매",
-          "action": "회피 / 비중 축소",
-          "cross_highlights": [],
-          "volume_ratio_20d": 0.008668470766575832,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "AMD",
-          "ai_score": 45,
-          "ai_state": "관망",
-          "ai_action": "보유 / 비중 축소",
-          "ai_note": "AI 가속기 시장에서의 경쟁 심화와 함께 최근 단기 데드크로스 발생 및 RSI 과매도 구간 진입이 확인되었습니다. 20일선 아래에서 약세를 보이고 있으며, 50일선 지지 여부가 중요합니다. 반등 시 비중 축소를 고려하는 것이 좋습니다.",
-          "close": 534.1199951171875,
-          "change_pct": -4.999730773539723,
-          "score": 29,
-          "state": "회피",
-          "action": "회피 / 비중 축소",
-          "cross_highlights": [
-            "AMD 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 30 (과매도 구간)"
-          ],
-          "volume_ratio_20d": 0.0030255358549283054,
-          "signals": {
-            "short_cross": "bear",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "TEM",
-          "ai_score": 25,
-          "ai_state": "회피",
-          "ai_action": "회피 / 비중 축소",
-          "ai_note": "의료 AI 분야에서 협업을 확대하고 있으나, 전반적인 AI 섹터의 조정과 함께 주가 약세가 지속되고 있습니다. 20일선 및 50일선 아래에서 하락 추세가 뚜렷하며, RSI 과매도 구간 진입. 당분간 관망하며 추세를 지켜보는 것이 좋습니다.",
-          "close": 65.56079864501953,
-          "change_pct": -7.829606106347519,
-          "score": 26,
-          "state": "회피",
-          "action": "회피 / 비중 축소",
-          "cross_highlights": [],
-          "volume_ratio_20d": 0.0037070932739735234,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "SOXX",
-          "ai_score": 20,
-          "ai_state": "회피",
-          "ai_action": "회피 / 비중 축소",
-          "ai_note": "반도체 섹터 전반의 약세와 AI 버블 우려가 지속되며 9거래일 연속 하락했습니다. RSI 과매도 구간 진입 및 20일선 아래에서 약세 흐름이 이어지고 있습니다. 단기 반등 시 비중 축소를 고려해야 합니다.",
-          "close": 499.05999755859375,
-          "change_pct": -3.040551717660922,
-          "score": 23,
-          "state": "회피",
-          "action": "회피 / 비중 축소",
-          "cross_highlights": [
-            "SOXX 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 24 (과매도 구간)"
-          ],
-          "volume_ratio_20d": 0.007849648885786358,
-          "signals": {
-            "short_cross": "bear",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "SERV",
-          "ai_score": 15,
-          "ai_state": "회피",
-          "ai_action": "회피 / 비중 축소",
-          "ai_note": "자율주행 로봇 분야에서 사업 확장을 시도하고 있으나, 수익성 개선에 대한 의문과 함께 주가 급락이 이어지고 있습니다. RSI 과매도 구간 진입 및 20일선 아래에서 약세 흐름이 뚜렷합니다. 당분간 회피하는 것이 좋습니다.",
-          "close": 3.234999895095825,
-          "change_pct": -7.306593517023119,
-          "score": 10,
-          "state": "회피",
-          "action": "회피 / 비중 축소",
-          "cross_highlights": [
-            "SERV 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 26 (과매도 구간)"
-          ],
-          "volume_ratio_20d": 0.0014860734219718176,
-          "signals": {
-            "short_cross": "bear",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "KORU",
-          "ai_score": 10,
-          "ai_state": "회피",
-          "ai_action": "회피 / 비중 축소",
-          "ai_note": "한국 증시의 변동성 확대와 함께 최근 중기 데드크로스 발생 및 RSI 과매도 구간 진입이 확인되었습니다. 20일선 및 50일선 아래에서 약세 흐름이 지속되고 있으며, 당분간 관망하며 추세를 지켜보는 것이 좋습니다.",
-          "close": 11.029999732971191,
-          "change_pct": -8.159870751325416,
-          "score": 9,
-          "state": "회피",
-          "action": "회피 / 비중 축소",
-          "cross_highlights": [
-            "KORU 최근 중기 데드크로스: 20일선이 50일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 24 (과매도 구간)"
-          ],
-          "volume_ratio_20d": 0.011254816552720048,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "bear"
-          }
-        }
-      ]
-    },
     {
       "generated_at_et": "2026-10-18 20:19 ET",
       "market_data_as_of": "2026-10-16 13:55 ET (5분봉)",
@@ -24367,6 +24203,13 @@
     },
     {
       "generated_at_et": "2026-12-12 19:47 ET",
+      "market_data_as_of": "2026-12-11 10:22 ET (5분봉)",
+      "status": "error",
+      "error": "종목 AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'",
+      "items": []
+    },
+    {
+      "generated_at_et": "2026-12-13 09:01 ET",
       "market_data_as_of": "2026-12-11 10:22 ET (5분봉)",
       "status": "error",
       "error": "종목 AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'",
