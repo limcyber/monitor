@@ -1,40 +1,7 @@
 {
-  "updated_at_et": "2026-12-13 09:01 ET",
+  "updated_at_et": "2026-12-14 00:10 ET",
   "count": 200,
   "items": [
-    {
-      "generated_at_et": "2026-10-18 20:19 ET",
-      "market_data_as_of": "2026-10-16 13:55 ET (5분봉)",
-      "market": {
-        "score": 44,
-        "level": 3,
-        "state": "레벨 3/6 - 중립 / 혼조",
-        "action": "보유 / 비중 축소",
-        "cross_highlights": [
-          "나스닥 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 38 (하방 우세)"
-        ],
-        "top_reasons": [
-          "50일선 위 종목 비율이 낮아 중간 흐름도 약합니다 (0)",
-          "소형주가 대형주보다 약해 공격적인 분위기가 아닙니다 (-2)",
-          "S&P500이 200일선 위에 있습니다 (+10)"
-        ],
-        "metrics": {
-          "vix_close": 18.979999542236328,
-          "tnx_close": 5.099999904632568,
-          "pct_above_20dma": 66.99801192842942,
-          "pct_above_50dma": 43.538767395626245
-        }
-      },
-      "ai_analysis": {
-        "status": "error",
-        "model": "gemini-2.5-flash",
-        "content": "AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'"
-      },
-      "ai_notifications": {
-        "count": 0,
-        "items": []
-      }
-    },
     {
       "generated_at_et": "2026-10-19 01:00 ET",
       "market_data_as_of": "2026-10-16 13:55 ET (5분봉)",
@@ -7496,6 +7463,57 @@
     },
     {
       "generated_at_et": "2026-12-13 09:01 ET",
+      "market_data_as_of": "2026-12-11 10:22 ET (5분봉)",
+      "market": {
+        "score": 15,
+        "level": 1,
+        "state": "레벨 1/6 - 방어 우선",
+        "action": "신규 진입 자제 / 방어",
+        "cross_highlights": [
+          "S&P500 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 57 (상방 우세)",
+          "나스닥 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 57 (상방 우세)"
+        ],
+        "top_reasons": [
+          "VIX가 매우 높아 점수 상한이 걸렸습니다 (상한 50)",
+          "20일선 위 종목 비율이 너무 낮아 시장 폭이 크게 약합니다 (-6)",
+          "50일선 위 종목 비율이 낮아 중간 흐름도 약합니다 (0)"
+        ],
+        "metrics": {
+          "vix_close": 25.670000076293945,
+          "tnx_close": 4.855000019073486,
+          "pct_above_20dma": 29.22465208747515,
+          "pct_above_50dma": 43.93638170974155
+        }
+      },
+      "ai_analysis": {
+        "status": "error",
+        "model": "gemini-2.5-flash",
+        "content": "AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'"
+      },
+      "ai_notifications": {
+        "count": 2,
+        "items": [
+          {
+            "id": "ai-tnx-shock",
+            "priority": "high",
+            "kind": "ai_macro_shock",
+            "scope": "market",
+            "title": "10년물 금리 급변",
+            "message": "10년물 금리가 직전 AI 갱신 대비 1.6% 움직였습니다. 성장주와 전체 밸류에이션 부담을 다시 확인할 필요가 있습니다."
+          },
+          {
+            "id": "ai-vix-shock",
+            "priority": "high",
+            "kind": "ai_macro_shock",
+            "scope": "market",
+            "title": "변동성 급등",
+            "message": "VIX가 직전 AI 갱신 대비 +7.8% 급등했습니다. 리스크 오프 신호로 보고 방어적으로 대응하는 편이 좋습니다."
+          }
+        ]
+      }
+    },
+    {
+      "generated_at_et": "2026-12-14 00:10 ET",
       "market_data_as_of": "2026-12-11 10:22 ET (5분봉)",
       "market": {
         "score": 15,
