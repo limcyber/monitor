@@ -1,41 +1,7 @@
 {
-  "updated_at_et": "2026-12-18 09:33 ET",
+  "updated_at_et": "2026-12-18 14:24 ET",
   "count": 200,
   "items": [
-    {
-      "generated_at_et": "2026-10-21 08:07 ET",
-      "market_data_as_of": "2026-10-20 14:55 ET (5분봉)",
-      "market": {
-        "score": 60,
-        "level": 4,
-        "state": "레벨 4/6 - 살아나는 구간",
-        "action": "소규모 매수 / 보유",
-        "cross_highlights": [
-          "S&P500 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 56 (상방 우세)",
-          "나스닥 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 43 (하방 우세)"
-        ],
-        "top_reasons": [
-          "S&P500이 200일선 위에 있습니다 (+10)",
-          "나스닥이 200일선 위에 있습니다 (+10)",
-          "S&P500의 50일선이 200일선 위에 있습니다 (+8)"
-        ],
-        "metrics": {
-          "vix_close": 17.389999389648438,
-          "tnx_close": 5.11899995803833,
-          "pct_above_20dma": 70.37773359840955,
-          "pct_above_50dma": 53.28031809145129
-        }
-      },
-      "ai_analysis": {
-        "status": "error",
-        "model": "gemini-2.5-flash",
-        "content": "AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'"
-      },
-      "ai_notifications": {
-        "count": 0,
-        "items": []
-      }
-    },
     {
       "generated_at_et": "2026-10-21 13:28 ET",
       "market_data_as_of": "2026-10-21 11:20 ET (5분봉)",
@@ -7679,6 +7645,37 @@
             "ticker": "NVDA"
           }
         ]
+      }
+    },
+    {
+      "generated_at_et": "2026-12-18 14:24 ET",
+      "market_data_as_of": "2026-12-18 10:25 ET (5분봉)",
+      "market": {
+        "score": 4,
+        "level": 1,
+        "state": "레벨 1/6 - 방어 우선",
+        "action": "신규 진입 자제 / 방어",
+        "cross_highlights": [],
+        "top_reasons": [
+          "50일선 위 종목 비율이 낮아 중간 흐름도 약합니다 (0)",
+          "대형주 몇 종목에만 힘이 몰리고 있습니다 (-2)",
+          "소형주가 대형주보다 약해 공격적인 분위기가 아닙니다 (-2)"
+        ],
+        "metrics": {
+          "vix_close": 19.290000915527344,
+          "tnx_close": 4.9830002784729,
+          "pct_above_20dma": 38.9662027833002,
+          "pct_above_50dma": 40.95427435387674
+        }
+      },
+      "ai_analysis": {
+        "status": "error",
+        "model": "gemini-2.5-flash",
+        "content": "AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'"
+      },
+      "ai_notifications": {
+        "count": 0,
+        "items": []
       }
     }
   ]
