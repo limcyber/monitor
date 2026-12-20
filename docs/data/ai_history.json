@@ -1,40 +1,7 @@
 {
-  "updated_at_et": "2026-12-20 04:37 ET",
+  "updated_at_et": "2026-12-20 10:29 ET",
   "count": 200,
   "items": [
-    {
-      "generated_at_et": "2026-10-23 01:07 ET",
-      "market_data_as_of": "2026-10-22 15:30 ET (5분봉)",
-      "market": {
-        "score": 50,
-        "level": 3,
-        "state": "레벨 3/6 - 중립 / 혼조",
-        "action": "보유 / 비중 축소",
-        "cross_highlights": [
-          "S&P500 최근 단기 데드크로스: 5일선이 20일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 44 (하방 우세)"
-        ],
-        "top_reasons": [
-          "소형주가 대형주보다 약해 공격적인 분위기가 아닙니다 (-2)",
-          "S&P500이 20일선 아래라 단기 흐름이 약합니다 (-2)",
-          "S&P500이 200일선 위에 있습니다 (+10)"
-        ],
-        "metrics": {
-          "vix_close": 19.899999618530273,
-          "tnx_close": 4.953000068664551,
-          "pct_above_20dma": 71.76938369781311,
-          "pct_above_50dma": 59.443339960238575
-        }
-      },
-      "ai_analysis": {
-        "status": "error",
-        "model": "gemini-2.5-flash",
-        "content": "AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'"
-      },
-      "ai_notifications": {
-        "count": 0,
-        "items": []
-      }
-    },
     {
       "generated_at_et": "2026-10-23 06:18 ET",
       "market_data_as_of": "2026-10-22 15:30 ET (5분봉)",
@@ -7590,6 +7557,37 @@
     },
     {
       "generated_at_et": "2026-12-20 04:37 ET",
+      "market_data_as_of": "2026-12-18 10:25 ET (5분봉)",
+      "market": {
+        "score": 4,
+        "level": 1,
+        "state": "레벨 1/6 - 방어 우선",
+        "action": "신규 진입 자제 / 방어",
+        "cross_highlights": [],
+        "top_reasons": [
+          "50일선 위 종목 비율이 낮아 중간 흐름도 약합니다 (0)",
+          "대형주 몇 종목에만 힘이 몰리고 있습니다 (-2)",
+          "소형주가 대형주보다 약해 공격적인 분위기가 아닙니다 (-2)"
+        ],
+        "metrics": {
+          "vix_close": 19.290000915527344,
+          "tnx_close": 4.9830002784729,
+          "pct_above_20dma": 38.9662027833002,
+          "pct_above_50dma": 40.95427435387674
+        }
+      },
+      "ai_analysis": {
+        "status": "error",
+        "model": "gemini-2.5-flash",
+        "content": "AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'"
+      },
+      "ai_notifications": {
+        "count": 0,
+        "items": []
+      }
+    },
+    {
+      "generated_at_et": "2026-12-20 10:29 ET",
       "market_data_as_of": "2026-12-18 10:25 ET (5분봉)",
       "market": {
         "score": 4,
