@@ -1,166 +1,7 @@
 {
-  "updated_at_et": "2027-01-01 20:23 ET",
+  "updated_at_et": "2027-01-02 02:59 ET",
   "count": 200,
   "items": [
-    {
-      "generated_at_et": "2026-11-01 10:24 ET",
-      "market_data_as_of": "2026-10-30 12:15 ET (5분봉)",
-      "status": "ok",
-      "error": null,
-      "items": [
-        {
-          "ticker": "NVDA",
-          "ai_score": 25,
-          "ai_state": "하락세",
-          "ai_action": "관망",
-          "ai_note": "최근 중기 데드크로스가 발생했으며, 거래량과 RSI 모두 하락세를 지지하고 있습니다. 현재 시장 대비 약한 모습을 보이고 있어 추가 하락 가능성을 염두에 두고 관망하는 것이 좋습니다.",
-          "close": 204.9199981689453,
-          "change_pct": -4.090613752392269,
-          "score": 16,
-          "state": "회피",
-          "action": "관찰",
-          "cross_highlights": [
-            "NVDA 최근 중기 데드크로스: 20일선이 50일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 31 (하방 우세)"
-          ],
-          "volume_ratio_20d": 0.006982984658145464,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "bear"
-          }
-        },
-        {
-          "ticker": "TSLA",
-          "ai_score": 75,
-          "ai_state": "상승세",
-          "ai_action": "선별적 매수",
-          "ai_note": "시장에 비해 상대적으로 강한 흐름을 보이며 50일선과 20일선 위에 위치하고 있습니다. 최근 로켓 추진체 관련 뉴스와 함께 로봇 기술 발전 소식이 긍정적으로 작용할 수 있습니다.",
-          "close": 400.1145935058594,
-          "change_pct": -0.7898324779381238,
-          "score": 79,
-          "state": "양호",
-          "action": "매우 선별적 접근",
-          "cross_highlights": [],
-          "volume_ratio_20d": 0.0024638878895496597,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "META",
-          "ai_score": 30,
-          "ai_state": "하락세",
-          "ai_action": "관망",
-          "ai_note": "시장 대비 약한 모습을 보이며 20일선 및 50일선 아래에 위치하고 있습니다. 최근 AI 챗봇 'Muse' 출시와 인간형 로봇 개발 소식이 있으나, 데이터 프라이버시 관련 소송 등 부정적인 이슈도 존재합니다.",
-          "close": 620.47998046875,
-          "change_pct": -0.6469030513276963,
-          "score": 19,
-          "state": "회피",
-          "action": "관찰",
-          "cross_highlights": [],
-          "volume_ratio_20d": 0.004310218223430863,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "AMD",
-          "ai_score": 20,
-          "ai_state": "하락세",
-          "ai_action": "관망",
-          "ai_note": "시장 대비 약한 흐름을 보이며 20일선 및 50일선 아래에 있습니다. AI 및 데이터센터 기술에 집중하며 경쟁력을 강화하고 있으나, 최근 인텔 실적 발표에 따른 반도체 섹터 전반의 약세가 부담으로 작용하고 있습니다.",
-          "close": 505.4700012207031,
-          "change_pct": -10.760563456166206,
-          "score": 15,
-          "state": "회피",
-          "action": "관찰",
-          "cross_highlights": [],
-          "volume_ratio_20d": 0.008743890559853223,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "TEM",
-          "ai_score": 35,
-          "ai_state": "혼조세",
-          "ai_action": "관망",
-          "ai_note": "단기 골든크로스가 발생했으나 중기 데드크로스가 동시에 나타나 혼조세를 보이고 있습니다. 거래량은 약한 편이며, 최근 EU IVDR 인증 획득 및 제약사와의 데이터 라이선싱 계약 소식이 있습니다.",
-          "close": 72.41999816894531,
-          "change_pct": -6.962999003003533,
-          "score": 24,
-          "state": "회피",
-          "action": "관찰",
-          "cross_highlights": [
-            "TEM 최근 단기 골든크로스: 5일선이 20일선을 위로 돌파했습니다. 거래량 0.1x (거래량 약함) / RSI 56 (상방 우세)",
-            "TEM 최근 중기 데드크로스: 20일선이 50일선 아래로 내려갔습니다. 거래량 0.1x (거래량 약함) / RSI 56 (상방 우세)"
-          ],
-          "volume_ratio_20d": 0.051046248411487846,
-          "signals": {
-            "short_cross": "bull",
-            "mid_cross": "bear"
-          }
-        },
-        {
-          "ticker": "SOXX",
-          "ai_score": 15,
-          "ai_state": "하락세",
-          "ai_action": "관망",
-          "ai_note": "최근 중기 데드크로스가 발생했으며, 거래량과 RSI 모두 하락세를 나타내고 있습니다. 시장 대비 약한 모습을 보이며 20일선 아래에 위치해 있어 추가 하락 가능성이 있습니다.",
-          "close": 469.92999267578125,
-          "change_pct": -8.549019952531644,
-          "score": 12,
-          "state": "회피",
-          "action": "관찰",
-          "cross_highlights": [
-            "SOXX 최근 중기 데드크로스: 20일선이 50일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 32 (하방 우세)"
-          ],
-          "volume_ratio_20d": 0.005762406337544744,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "bear"
-          }
-        },
-        {
-          "ticker": "SERV",
-          "ai_score": 10,
-          "ai_state": "하락세",
-          "ai_action": "관망",
-          "ai_note": "시장 대비 매우 약한 흐름을 보이며 20일선 및 50일선 아래에 있습니다. 2분기 실적에서 매출 성장은 있었으나 영업 손실이 확대되었고, 현금 소진율이 높아 주의가 필요합니다.",
-          "close": 2.634999990463257,
-          "change_pct": -7.218307390900625,
-          "score": 11,
-          "state": "회피",
-          "action": "관찰",
-          "cross_highlights": [],
-          "volume_ratio_20d": 0.0018093472399548702,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "none"
-          }
-        },
-        {
-          "ticker": "KORU",
-          "ai_score": 10,
-          "ai_state": "하락세",
-          "ai_action": "관망",
-          "ai_note": "시장 대비 약한 흐름을 보이며 20일선 및 50일선 아래에 있습니다. 최근 한국 시장 전반의 약세와 함께 ETF 자체의 변동성이 큰 편이므로 관망하는 것이 좋습니다.",
-          "close": 10.650099754333496,
-          "change_pct": -16.338569227767998,
-          "score": 11,
-          "state": "회피",
-          "action": "관찰",
-          "cross_highlights": [],
-          "volume_ratio_20d": 0.0031207158247655593,
-          "signals": {
-            "short_cross": "none",
-            "mid_cross": "none"
-          }
-        }
-      ]
-    },
     {
       "generated_at_et": "2026-11-01 14:50 ET",
       "market_data_as_of": "2026-10-30 12:15 ET (5분봉)",
@@ -23869,6 +23710,164 @@
       "status": "error",
       "error": "종목 AI 분석 실패: type object 'datetime.time' has no attribute 'sleep'",
       "items": []
+    },
+    {
+      "generated_at_et": "2027-01-02 02:59 ET",
+      "market_data_as_of": "2026-12-31 16:00 ET (Close)",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "ticker": "NVDA",
+          "ai_score": 10,
+          "ai_state": "회피",
+          "ai_action": "비중 축소",
+          "ai_note": "미국 수출 규제로 중국향 블랙웰 칩 판매가 1월 1일부터 금지되며, 최대 440억 달러의 매출이 위험에 처할 수 있다는 분석이 있습니다.. 보유 중이라면 규제 영향을 주시하며 비중 축소를 고려하십시오.",
+          "close": 134.8221,
+          "change_pct": -1.3520876517910119,
+          "score": 15,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "TSLA",
+          "ai_score": 25,
+          "ai_state": "회피",
+          "ai_action": "비중 축소",
+          "ai_note": "로보택시와 옵티머스 로봇에 미래를 걸고 있지만, 2027년에도 전기차 생산을 늦출 수 없다는 분석이 있습니다.. 중기 데드크로스 신호와 약한 거래량을 고려하여 비중 축소를 권고합니다.",
+          "close": 390.28,
+          "change_pct": 0.7070215705897942,
+          "score": 22,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "TSLA 최근 중기 데드크로스: 20일선이 50일선 아래로 내려갔습니다. 거래량 0.0x (거래량 약함) / RSI 80 (과열 구간)"
+          ],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "bear"
+          }
+        },
+        {
+          "ticker": "META",
+          "ai_score": 45,
+          "ai_state": "약함",
+          "ai_action": "보유 유지",
+          "ai_note": "AI 모델 경쟁력 강화에 집중하며 새로운 AI 모델을 공개했으나, 네덜란드에서 스마트 글래스 판매 금지 및 AI 모델 훈련에 네덜란드 거주자 녹취 사용 금지 명령을 받았습니다.. 중기 골든크로스 신호가 있으나 거래량이 약하므로, 보유 중이라면 추세를 지켜보며 대응하는 것이 좋습니다.",
+          "close": 703.1525,
+          "change_pct": -0.28892956995310026,
+          "score": 47,
+          "state": "약함",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "META 최근 중기 골든크로스: 20일선이 50일선을 위로 돌파했습니다. 거래량 0.0x (거래량 약함) / RSI 65 (상방 우세)"
+          ],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "bull"
+          }
+        },
+        {
+          "ticker": "AMD",
+          "ai_score": 30,
+          "ai_state": "회피",
+          "ai_action": "비중 축소",
+          "ai_note": "3분기 매출이 전년 대비 45% 증가하며 데이터센터 매출이 사상 최고치를 기록했으나, 미국 수출 규제로 인한 중국향 칩 판매 불확실성이 존재합니다.. 현재 거래량이 약하고 시장 대비 힘이 약한 모습을 보이므로 비중 축소를 고려하십시오.",
+          "close": 466.61,
+          "change_pct": -1.361375744456672,
+          "score": 26,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "TEM",
+          "ai_score": 35,
+          "ai_state": "약함",
+          "ai_action": "보유 유지",
+          "ai_note": "3분기 실적 발표 후 주가가 상승했으나, AI 헬스케어 섹터 전반의 약세와 내부자 매도 물량으로 인해 하락했습니다.. 현재 거래량이 약하고 시장 대비 힘이 약한 모습을 보이므로 보유 중이라면 추세를 지켜보며 대응하는 것이 좋습니다.",
+          "close": 64.22,
+          "change_pct": -0.8185328185328244,
+          "score": 37,
+          "state": "약함",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "SOXX",
+          "ai_score": 15,
+          "ai_state": "회피",
+          "ai_action": "비중 축소",
+          "ai_note": "반도체 ETF인 SOXX는 2026년 S&P 500을 크게 상회했으나, 밸류에이션 부담과 AI 칩 수출 규제 우려로 인해 하락세를 보이고 있습니다.. 시장보다 힘이 약하고 주요 이동평균선 아래에 있어 비중 축소를 권고합니다.",
+          "close": 135.7,
+          "change_pct": -1.538243514406068,
+          "score": 15,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "SERV",
+          "ai_score": 10,
+          "ai_state": "회피",
+          "ai_action": "비중 축소",
+          "ai_note": "로보틱스 섹터 전반의 약세와 함께 주가가 크게 하락했으며, 2026년 매출 전망치를 하향 조정했습니다.. 시장보다 힘이 약하고 주요 이동평균선 아래에 있어 비중 축소를 권고합니다.",
+          "close": 2.081,
+          "change_pct": -4.101385860130701,
+          "score": 14,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [
+            "SERV 최근 단기 골든크로스: 5일선이 20일선을 위로 돌파했습니다. 거래량 0.0x (거래량 약함) / RSI 53 (중립)"
+          ],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "bull",
+            "mid_cross": "none"
+          }
+        },
+        {
+          "ticker": "KORU",
+          "ai_score": 5,
+          "ai_state": "회피",
+          "ai_action": "비중 축소",
+          "ai_note": "한국 증시 ETF인 KORU는 최근 외국인 자금 유출과 반도체 섹터의 부진으로 약세를 보이고 있습니다.. 시장보다 힘이 약하고 주요 이동평균선 아래에 있어 비중 축소를 권고합니다.",
+          "close": 5.73,
+          "change_pct": -1.206899800566974,
+          "score": 8,
+          "state": "회피",
+          "action": "회피 / 비중 축소",
+          "cross_highlights": [],
+          "volume_ratio_20d": 0.0,
+          "signals": {
+            "short_cross": "none",
+            "mid_cross": "none"
+          }
+        }
+      ]
     }
   ]
 }
